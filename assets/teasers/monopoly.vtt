@@ -1,0 +1,5 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:19.500
+An emulation of the Korg Mono/Poly built on a fork of the Surge XT synthesiser, so the four-oscillator routing, cross-modulation and sync are rebuilt rather than approximated.
